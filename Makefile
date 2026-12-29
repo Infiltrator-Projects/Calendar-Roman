@@ -8,7 +8,7 @@ BUILD_DIR ?= build
 PROVIDER_REPOSITORY := Calendar-Roman
 RESOURCE_NAME := Ancient Roman Calendar Notation
 COMMON_DIR := common
-COMMON_REVISION := d86d4861c71677421f9e2ce2eb9899d02f3164ed
+COMMON_REVISION := 40229eeab44333eb49039826aca43e6e70e5259b
 COMMON_VERSION := 1.19.98
 COMMON_BUILD_DIR := $(abspath $(BUILD_DIR))/common
 COMMON_ARCHIVE := $(COMMON_BUILD_DIR)/libinfiltratr-common.a
@@ -74,8 +74,8 @@ audit-authorities: all
 clean:
 	rm -rf "$(BUILD_DIR)"
 release:
-	bash common/calendar-tools/build.sh release
+	bash packaging/installer/build.sh release
 deb:
-	bash common/calendar-tools/build.sh deb --profile portable
+	bash packaging/installer/build.sh deb --profile portable
 native-deb:
-	bash common/calendar-tools/build.sh deb --profile aggressive
+	bash packaging/installer/build.sh deb --profile aggressive
