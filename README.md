@@ -1,28 +1,27 @@
 # Ancient Roman Calendar Notation
 
-InfiltratorOS calendar provider `roman` for the version 1 temporal API.
+Roman inscriptions often locate a date by counting towards the Kalends, Nones or Ides. The civil basis here is regular Julian. The older Republican intercalary month, consular dating and early irregular leap years need separate evidence. Ab urbe condita is the era used for the label.
 
-A proleptic Julian date determines the inclusive count to the Kalends, Nones or Ides. The leap day duplicates the sixth day before the Kalends of March.
+The InfiltratorOS calendar resource `roman` implements the [Ancient Roman Calendar Notation reference](docs/reference/README.md). The reference covers the selected historical convention, calculations, numerical limits, worked examples, vocabulary, public interface and sources.
 
-## Build and test
+- [Offline reconstruction and independent testing](docs/reference/REBUILD.md)
+- [Feature and evidence register](docs/reference/COVERAGE.md)
+- [Illustrated reading guide](docs/GUIDE.pdf)
+- [Source history](SOURCE.md)
 
-Use a recursive checkout, GCC with C++20 support, GNU Make, Bash and binutils. The pinned Common checkout provides the public headers and fixture runner.
+## Build and verify
 
-    make -j2
-    make check
-    make sanitise
-    make benchmark BASELINE="/absolute/path/to/previous/Ancient Roman Calendar Notation.so"
+Use a native GNU/Linux C++20 toolchain with Make, Bash and binutils. The public declarations are included. No Common source checkout or third-party development library is required for a normal build or test.
 
-The portable build produces `build/Ancient Roman Calendar Notation.so`. The benchmark reports median thread CPU time over seven alternating runs per implementation. Each run uses the same 4,096 inputs.
+```sh
+make -j2
+make check
+make audit-authorities
+make sanitise
+```
 
-## Design
+The portable resource is `build/Ancient Roman Calendar Notation.so`. Use `make deb` in a clean Git checkout for the portable Debian package or `make native-deb` for profile-guided compilation. The existing release workflow retains its source and Common revision identities.
 
-`src/model.hpp` defines the supported range, conversion from Julian day numbers and navigation. `src/display.hpp` handles all five display parts. `src/provider.cpp` checks ABI arguments and commits outputs only on success. The exported resource and provider tables are immutable. The formatter uses a bounded stack buffer and the caller owns the final text.
+## Model boundary
 
-The regression suite keeps the earlier reference and accuracy vectors. It also checks both date limits, all days in a continuous modern interval, period transitions, zero moves, UTF-8 byte lengths and failed writes. The expected labels in the ABI checks come from the prior release.
-
-## Packaging
-
-`make deb` builds the portable Debian package. `make native-deb` uses profile feedback on the build machine. Both keep the existing module path `/System/Resources/Calendars/Ancient Roman Calendar Notation.so` and ship the existing guide. Branch checks run in isolated installation roots. Only main can publish a release.
-
-See [the calendar model](docs/MODEL.md) and [source provenance](SOURCE.md). Earlier validation and forensic records are historical.
+The era follows the selected foundation convention. Year-only output refers to the current year even when the compound date names next January.
