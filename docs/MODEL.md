@@ -1,6 +1,6 @@
 # Ancient Roman Calendar Notation · model
 
-[Complete reference](reference/README.md) · [Rebuild and test](reference/REBUILD.md) · [Coverage register](reference/COVERAGE.md)
+[Reference manual, reconstruction and verification (PDF)](GUIDE.pdf)
 
 Roman inscriptions often locate a date by counting towards the Kalends, Nones or Ides. The civil basis here is regular Julian. The older Republican intercalary month, consular dating and early irregular leap years need separate evidence. Ab urbe condita is the era used for the label.
 
