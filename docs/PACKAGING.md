@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `daf4af6181af`. See the [current packaging](../README.md#packaging).
+
 # Ancient Roman Calendar Notation packaging
 
 Version: `VERSION`. Package: `infiltrator-calendar-roman`.

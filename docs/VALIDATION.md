@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `daf4af6181af`. See the [current build and test](../README.md#build-and-test).
+
 # Ancient Roman Calendar Notation — copy validation
 
 ## Completed checks

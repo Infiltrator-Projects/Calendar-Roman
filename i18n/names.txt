@@ -1,0 +1,12 @@
+Ianuarius
+Februarius
+Martius
+Aprilis
+Maius
+Iunius
+Iulius
+Augustus
+September
+October
+November
+December
