@@ -23,3 +23,7 @@ The portable resource is `build/Ancient Roman Calendar Notation.so`. Use `make d
 ## Model boundary
 
 The era follows the selected foundation convention. Year-only output refers to the current year even when the compound date names next January.
+
+## Installed files
+
+The portable and native packages install `/System/Libraries/Calendars/Ancient Roman Notation.so` and `/System/Resources/Manuals/Calendars/Ancient Roman Notation.pdf`. The package identifier remains `calendar-roman`.
