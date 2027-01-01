@@ -2,9 +2,9 @@
 
 Roman inscriptions often locate a date by counting towards the Kalends, Nones or Ides. The civil basis here is regular Julian. The older Republican intercalary month, consular dating and early irregular leap years need separate evidence. Ab urbe condita is the era used for the label.
 
-The InfiltratorOS calendar resource `roman` implements the rules in the [Ancient Roman Calendar Notation manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure, tests and sources.
+The InfiltratorOS calendar resource `roman` implements the rules in the [Ancient Roman Calendar Notation manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure and tests.
 
-- [History, cultural use, regional variants and annotated sources](docs/HISTORY.md) · also in the [manual](docs/GUIDE.pdf#page=14) from page 14
+- [History, cultural use and regional variants](docs/HISTORY.md) · also in the [manual](docs/GUIDE.pdf#page=14) from page 14
 - [Source history](SOURCE.md)
 
 ## Build and verify
